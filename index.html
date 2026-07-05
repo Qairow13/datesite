@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0" />
+    <title>Прогулка с тобой</title>
+    <meta name="description" content="Премиальное романтичное приглашение на прогулку" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="background" aria-hidden="true">
+      <div class="aurora aurora-one"></div>
+      <div class="aurora aurora-two"></div>
+      <div class="glow glow-one"></div>
+      <div class="glow glow-two"></div>
+      <div class="hearts-layer" id="hearts-layer"></div>
+    </div>
+
+    <main class="app-shell">
+      <section class="hero-card" id="hero-card">
+        <div class="eyebrow">Нежный момент</div>
+
+        <h1 id="typewriter-line-1" class="typewriter-line"></h1>
+        <h2 id="typewriter-line-2" class="typewriter-line secondary"></h2>
+
+        <div class="actions" id="actions">
+          <button class="action-button yes" id="yes-btn">Да ❤️</button>
+          <button class="action-button no" id="no-btn">Нет 🙈</button>
+        </div>
+
+        <div class="success-panel" id="success-panel" aria-live="polite">
+          <div class="success-badge">💖</div>
+          <h3>❤️ Наше маленькое свидание</h3>
+          <p class="time-line">🕛 07.07.2026 Время: 12:00 (после универа)</p>
+
+          <div class="dress-card" id="dress-card">
+            <h4>Выбери дресс-код 👗</h4>
+            <label class="select-wrap" for="dress-select">
+              <select id="dress-select">
+                <option value="" disabled selected>Выберите дресс-код</option>
+                <option value="🎓 Классика (как на вручение)">🎓 Классика (как на вручение)</option>
+                <option value="👕 Casual">👕 Casual</option>
+                <option value="👖 Джинсы + худи">👖 Джинсы + худи</option>
+              </select>
+              <span class="select-arrow">▾</span>
+            </label>
+            <button class="confirm-button" id="confirm-btn" disabled>Подтвердить ❤️</button>
+            <div class="status-message" id="status-message" aria-live="polite"></div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="config.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
